@@ -45,12 +45,12 @@ const Hero: React.FC = () => {
          <div className="absolute inset-0 bg-[linear-gradient(0deg,transparent_24%,rgba(255,255,255,0.05)_25%,rgba(255,255,255,0.05)_26%,transparent_27%,transparent_74%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.05)_76%,transparent_77%,transparent),linear-gradient(90deg,transparent_24%,rgba(255,255,255,0.05)_25%,rgba(255,255,255,0.05)_26%,transparent_27%,transparent_74%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.05)_76%,transparent_77%,transparent)] bg-[length:50px_50px] animate-grid-flow"></div>
       </div>
 
-      {/* Massive Background Number */}
+      {/* Massive Background Initials */}
       <motion.div 
         style={{ y: y1 }}
         className="absolute top-1/4 right-0 md:right-12 font-display font-bold italic text-[30vw] md:text-[40vw] text-white/5 select-none pointer-events-none leading-none z-0 tracking-tighter mix-blend-overlay"
       >
-        04
+        SR
       </motion.div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-10 flex-1 flex flex-col justify-center">
@@ -100,8 +100,8 @@ const Hero: React.FC = () => {
                         animate={{ x: 0, opacity: 1 }}
                         transition={{ duration: 1, ease: "circOut" }}
                     >
-                        {/* Row 1: SHIV (Outlined) */}
-                        <span className="text-transparent text-outline-white hover:text-white transition-colors duration-500 cursor-default opacity-80">
+                        {/* Row 1: SHIV (Solid) */}
+                        <span className="text-white hover:text-racingRed transition-colors duration-500 cursor-default opacity-100">
                            SHIV
                         </span>
                         

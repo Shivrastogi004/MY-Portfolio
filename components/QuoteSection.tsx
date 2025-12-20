@@ -24,7 +24,7 @@ const QuoteSection: React.FC = () => {
       {/* Background Text (Static) */}
       <div className="absolute inset-0 flex items-center justify-center opacity-5 select-none pointer-events-none">
         <span className="font-display font-bold italic text-[20vw] uppercase leading-none text-carbon">
-          FERRARI
+          RASTOGI
         </span>
       </div>
 
