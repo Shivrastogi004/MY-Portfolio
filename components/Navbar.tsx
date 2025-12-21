@@ -3,6 +3,7 @@ import { Menu, X, ChevronRight, Globe, Clock, Terminal, Download, ShoppingBag } 
 import { motion, AnimatePresence } from 'framer-motion';
 import CommandPalette from './CommandPalette';
 import TextScramble from './TextScramble';
+import resume from '../assest/RESUME_SHIV_RASTOGI_UPDATED.pdf';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -116,7 +117,7 @@ const Navbar: React.FC = () => {
             
             {/* "Impressive" Resume Button */}
             <a 
-              href="/resume.pdf"
+              href={resume}
               target="_blank"
               download
               className="hidden lg:flex items-center gap-3 bg-carbon text-white pl-4 pr-6 py-2 font-mono text-xs font-bold tracking-widest uppercase hover:bg-racingRed transition-all duration-300 relative group overflow-hidden border border-transparent hover:border-white/20 shadow-lg"
@@ -175,7 +176,7 @@ const Navbar: React.FC = () => {
                <div className="flex items-center gap-4">
                  <span className="font-mono text-xs text-racingRed tracking-[0.2em]">NAVIGATION_SYSTEM</span>
                  
-                 <a href="/resume.pdf" download className="md:hidden flex items-center gap-2 text-xs font-mono border border-white/20 px-3 py-2 uppercase hover:bg-white hover:text-black transition-colors bg-white/5">
+                 <a href={resume} download className="md:hidden flex items-center gap-2 text-xs font-mono border border-white/20 px-3 py-2 uppercase hover:bg-white hover:text-black transition-colors bg-white/5">
                     <Download size={12} /> Acquire CV
                  </a>
                </div>
