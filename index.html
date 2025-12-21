@@ -1,27 +1,29 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="https://vitejs.dev/logo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shiv Rastogi | Portfolio</title>
-    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:ital,wght@0,400;0,700;1,500;1,700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
     
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="./index.css" />
 
+    <!-- Tailwind CSS (CDN for immediate rendering support) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
         theme: {
           extend: {
             colors: {
-              racingRed: '#FF0000',
+              racingRed: '#FF0000', // Ferrari Red
               darkRed: '#CC0000',
               offWhite: '#F3F3F3',
-              carbon: '#0F0F0F',
+              carbon: '#0F0F0F', // Darker carbon
               asphalt: '#1c1c1c',
             },
             fontFamily: {
@@ -68,6 +70,9 @@
                 '0%': { transform: 'translate(0)' },
                 '20%': { transform: 'translate(-2px, 2px)' },
                 '40%': { transform: 'translate(-2px, -2px)' },
+                '60%': { transform: 'translate(2px, 2px)' },
+                '80%': { transform: 'translate(2px, -2px)' },
+                '100%': { transform: 'translate(0)' },
               },
               shine: {
                 '100%': { transform: 'translateX(100%)' },
@@ -77,26 +82,22 @@
         },
       }
     </script>
-
-    <script type="importmap">
-    {
-      "imports": {
-        "react": "https://esm.sh/react@^19.2.3",
-        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-        "react/": "https://esm.sh/react@^19.2.3/",
-        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
-        "framer-motion": "https://esm.sh/framer-motion@^12.23.26"
-      }
-    }
-    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.23.26"
+  }
+}
+</script>
 </head>
-
-<body class="bg-carbon text-offWhite antialiased overflow-x-hidden">
-    <div class="bg-noise fixed inset-0 pointer-events-none opacity-[0.03] z-50"></div>
-    <div class="bg-scanline fixed inset-0 pointer-events-none z-40"></div>
-    
+  <body class="antialiased">
+    <div class="bg-noise"></div>
+    <div class="bg-scanline"></div>
     <div id="root"></div>
-
     <script type="module" src="/index.tsx"></script>
-</body>
+  </body>
 </html>
