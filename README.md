@@ -1,6 +1,6 @@
 # Shiv Rastogi: portfolio
 
-**[Open the site](https://my-portfolio-six-pi-37.vercel.app)**
+**[Open the site](https://shivrastogi.vercel.app)**
 
 A full-screen 3D story. A 3D version of me walks visitors through my career and work, chapter by chapter. In the last chapter you point at anything and he walks over and explains it.
 
@@ -13,7 +13,7 @@ A full-screen 3D story. A 3D version of me walks visitors through my career and 
 | Path | What it is |
 |:--|:--|
 | [`index.html`](index.html), [`story/`](story) | The 3D story |
-| [`classic.html`](classic.html), [`components/`](components) | My earlier React and Framer Motion portfolio, live at [/classic.html](https://my-portfolio-six-pi-37.vercel.app/classic.html) |
+| [`classic.html`](classic.html), [`components/`](components) | My earlier React and Framer Motion portfolio, live at [/classic.html](https://shivrastogi.vercel.app/classic.html) |
 
 ## Run it
 
