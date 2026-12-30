@@ -30,7 +30,7 @@ const Experience: React.FC = () => {
                     <div className="text-6xl font-display font-bold italic text-racingRed leading-none">
                         {EDUCATION.gpa}
                     </div>
-                    <span className="font-mono text-xs text-gray-500 uppercase">Current CGPA Index</span>
+                    <span className="font-mono text-xs text-gray-500 uppercase">Final CGPA</span>
                 </div>
 
                 <div>

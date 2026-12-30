@@ -108,7 +108,7 @@ const Hero: React.FC = () => {
                   className="mb-6 flex items-center gap-3"
                 >
                     <div className="px-3 py-1 border border-racingRed text-racingRed font-mono text-xs font-bold tracking-widest uppercase bg-racingRed/10 shadow-[0_0_10px_rgba(255,0,0,0.2)]">
-                        Data Engineer
+                        Full-Stack AI Engineer
                     </div>
                     <div className="h-[1px] w-12 md:w-24 bg-gradient-to-r from-racingRed to-transparent"></div>
                     <span className="font-mono text-[10px] text-gray-500 uppercase tracking-widest hidden md:block">ID: SR-004</span>
@@ -181,8 +181,8 @@ const Hero: React.FC = () => {
                 transition={{ delay: 1 }}
                 className="hidden xl:flex flex-col gap-6 w-72 mb-12"
             >
-                <StatBox label="Deployments" value="12" sub="Production Ready" icon={Cpu} />
-                <StatBox label="Commits" value="850+" sub="Contributions" icon={Code} />
+                <StatBox label="Internships" value="4" sub="Then Full Time" icon={Cpu} />
+                <StatBox label="Papers" value="2" sub="IEEE / Springer" icon={Code} />
                 <StatBox label="Stack" value="FULL" sub="React / Python / AWS" icon={Database} />
             </motion.div>
         </div>
