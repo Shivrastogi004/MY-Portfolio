@@ -3,7 +3,7 @@ import { Menu, X, ChevronRight, Globe, Clock, Terminal, Download, ShoppingBag } 
 import { motion, AnimatePresence } from 'framer-motion';
 import CommandPalette from './CommandPalette';
 import TextScramble from './TextScramble';
-import resume from '../assest/RESUME_SHIV_RASTOGI_UPDATED.pdf';
+const resume = '/Shiv_Rastogi_Resume.pdf';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);

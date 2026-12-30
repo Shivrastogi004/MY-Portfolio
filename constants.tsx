@@ -2,7 +2,6 @@ import { Education, Experience, Project, SkillCategory, Publication, Achievement
 
 export const SOCIAL_LINKS = {
   email: "rastogishiv004@gmail.com",
-  phone: "+91 9569510826",
   linkedin: "https://www.linkedin.com/in/shiv-rastogi-8285a5239/",
   github: "https://github.com/Shivrastogi004",
   location: "Bangalore, India"
