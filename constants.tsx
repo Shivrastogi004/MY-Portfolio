@@ -13,19 +13,39 @@ export const EDUCATION: Education = {
   location: "Chennai, India",
   degree: "B.Tech",
   major: "Computer Science; w/s Big Data Analytics",
-  gpa: "9.87",
-  date: "Expected May 2026"
+  gpa: "9.88",
+  date: "Graduated May 2026"
 };
 
 export const EXPERIENCE: Experience[] = [
   {
     company: "MARKETSANDMARKETS",
     location: "Bangalore, India",
-    role: "SDE Intern",
-    date: "Sep 2025 – Present",
+    role: "Full-Stack AI Engineer",
+    date: "Jul 2026 – Present",
     points: [
-      "Developing full-stack market research applications using React, Python, and MongoDB.",
-      "Integrating Generative AI models to automate data analysis and enhance product features."
+      "Building GrowthIQ, an AI market research platform, across React, Node.js, Python and MongoDB, including its chat widget and live answer streaming.",
+      "Built RAG over published research reports and a market-sizing agent with tool calling, cutting its processing time by 70% with gevent and Redis.",
+      "Built scheduled AI agents that produce micro-artifacts in minutes and notify users when a market changes."
+    ]
+  },
+  {
+    company: "MARKETSANDMARKETS",
+    location: "Bangalore, India",
+    role: "Technology Intern",
+    date: "Sep 2025 – Jun 2026",
+    points: [
+      "Automated client reporting with a generator that turns Excel transcript data into PowerPoint decks.",
+      "Launched GrowthIQ's website, landing page and free-credit sign-up flow."
+    ]
+  },
+  {
+    company: "CSIR-CSIO",
+    location: "Chennai, India",
+    role: "Project Intern",
+    date: "Feb 2025 – Jun 2026",
+    points: [
+      "Researched deep learning-based object detection for drone imagery and video in Python and C."
     ]
   },
   {
@@ -74,6 +94,14 @@ export const PROJECTS: Project[] = [
 ];
 
 export const SKILLS: SkillCategory[] = [
+  {
+    category: "AI & LLMs",
+    skills: ["RAG", "LLM Agents", "Tool Calling", "Agentic Workflows", "LangChain", "Langfuse", "Qdrant", "Prompt Engineering"]
+  },
+  {
+    category: "Backend",
+    skills: ["Node.js", "FastAPI", "WebSockets", "Celery", "gevent", "MongoDB", "Redis"]
+  },
   {
     category: "Languages",
     skills: ["Python", "C++", "Java", "SQL", "HTML/CSS", "JavaScript"]
