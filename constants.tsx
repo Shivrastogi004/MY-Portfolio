@@ -115,7 +115,7 @@ export const SKILLS: SkillCategory[] = [
   },
   {
     category: "Tools",
-    skills: ["Git", "AWS (Certified)", "GitHub", "Jupyter Notebooks"]
+    skills: ["Git", "AWS (Academy)", "GitHub", "Jupyter Notebooks"]
   }
 ];
 
@@ -137,10 +137,10 @@ export const PUBLICATIONS: Publication[] = [
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    name: "AWS Certified Cloud Practitioner",
-    issuer: "Amazon Web Services",
-    date: "2024",
-    id: "Validation Number: Available on Request",
+    name: "AWS Academy Graduate: Machine Learning Foundations",
+    issuer: "AWS Academy",
+    date: "",
+    id: "Course completion badge",
     icon: "aws"
   },
   {

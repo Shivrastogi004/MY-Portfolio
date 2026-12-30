@@ -183,7 +183,7 @@ const Hero: React.FC = () => {
             >
                 <StatBox label="Internships" value="4" sub="Then Full Time" icon={Cpu} />
                 <StatBox label="Papers" value="2" sub="IEEE / Springer" icon={Code} />
-                <StatBox label="Stack" value="FULL" sub="React / Python / AWS" icon={Database} />
+                <StatBox label="Stack" value="FULL" sub="React / Python / AI" icon={Database} />
             </motion.div>
         </div>
 
